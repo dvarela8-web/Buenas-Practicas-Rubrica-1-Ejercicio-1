@@ -15,3 +15,17 @@ header {
     background: #4a90e2;
     color: #fff;
 }
+
+.habilidades,
+.libros {
+    display: grid;
+    gap: 15px;
+}
+
+.habilidades {
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+}
+
+.libros {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
