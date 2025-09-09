@@ -4,3 +4,14 @@ body {
     padding: 0;
     line-height: 1.6;
 }
+
+header,
+section {
+    padding: 20px;
+    text-align: center;
+}
+
+header {
+    background: #4a90e2;
+    color: #fff;
+}
